@@ -8,5 +8,5 @@
 * Download "IntelliJ IDEA Ultimate"
 
 ### 2. Create and Debug a Program
-Refer to the code in the repository folder workshop-1. 
+Refer to the code in the repository folder [Workshop-1](https://github.com/mvdmanish4/APP-Workshops/blob/master/Workshop%20-%201/starterproj/src/main/java/SampleProject.java). 
 
