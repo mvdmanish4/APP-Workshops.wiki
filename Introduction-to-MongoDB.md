@@ -9,16 +9,64 @@
 * MongoDB Compass: https://www.mongodb.com/download-center/compass
 
 ### 2. Overview of MongoDB basics
-a. **SQL vs NoSQL** <br>
-b. **Types of NoSQL databases** <br>
-c. **MongoDB**: MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need. <br>
-   ![RDBMS terminology with MongoDB](https://ibb.co/qNcq0qG)
+a. **SQL vs NoSQL**: <br>
+* SQL databases are primarily Relational Databases (RDBMS); whereas NoSQL database is primarily non-relational or distributed database.
+* SQL is table-based whereas NoSQL can be either of document-based, key-value pairs, graph databases or wide-column stores.
+* Schema: SQL databases have predefined schema whereas NoSQL databases have a dynamic schema for unstructured data.
+* Scalability: SQL databases are vertically scalable whereas the NoSQL databases are horizontally scalable.
+
+b. **Types of NoSQL databases**: <br>
+* **Document Based**:  Pair each key with a complex data structure known as a document. Documents can contain many different key-value pairs, or key-array pairs, or even nested documents. MongoDB is the most popular of these databases.
+* **Key-Value Pairs**: Are the simplest. Every item in the database is stored as an attribute name (or "key") together with its value. Riak, Voldemort, and Redis are the most well-known in this category.
+* **Graph Databases**: Are used to store information about networks, such as social connections. Examples are Neo4J and HyperGraphDB.
+* **Wide Column Stores**: Store data together as columns instead of rows and are optimized for queries over large datasets. The most popular are Cassandra and HBase.
 
 
-d. MongoDB Queries: <br>
+
+c. **MongoDB**:
+<br> MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need. <br>
+   
+![RDBMS terminology with MongoDB](https://i.ibb.co/ZBF4H4s/Lab1.png)
+
+d. **MongoDB Queries**: <br>
 * Database
+   * Create database: <br>
+		`use DATABASE_NAME` 
+   * Currently selected database: <br>
+        `db`
+   * Drop database: <br>
+        `db.dropDatabase()` 
+   * Show databases: <br>
+         `show dbs`
 * Collections
+   * Create collection: <br>
+		`db.createCollection(COLLECTION_NAME)` 
+   * Drop collection: <br>
+        `db.COLLECTION_NAME.drop()` 
+   * Show collections: <br>
+         `show collections`
 * Documents
+   * Insert document: <br>
+		`db.COLLECTION_NAME.insert(document)` 
+
+   * Query documents: <br>
+      * Display all the documents in a non-structured way: <br>
+         `db.COLLECTION_NAME.find()` <br>
+      * Display all the documents in a structured way: <br>
+         `db.COLLECTION_NAME.find().pretty()` <br>
+      * AND & OR queries: <br>
+         `db.mycol.find({$and: [{key1: value1}, {key2:value2}]}).pretty()` <br>
+      * 'Likes' queries: <br>
+         `db.mycol.find({"likes":{$lt:50}}).pretty()` <br>
+
+   * Update documents: <br>
+		* The update() method updates the values in the existing document:<br>
+           `db.COLLECTION_NAME.update(SELECTION_CRITERIA, UPDATED_DATA)`
+        * The save() method replaces the existing document with the new document passed in the save() method:<br>
+           `db.COLLECTION_NAME.save({_id:ObjectId(),NEW_DATA})`
+
+   * Delete documents: <br>
+         `db.COLLECTION_NAME.remove(DELLETION_CRITTERIA)`
 
 ### 3. Using MongoDB Compass
 * Tutorial: https://docs.mongodb.com/manual/tutorial/getting-started/
