@@ -31,7 +31,8 @@ c. **MongoDB**:
 d. **MongoDB Queries**: <br>
 * Database
    * Create database: <br>
-		`use DATABASE_NAME` 
+		`use DATABASE_NAME`<br>
+         Ex:`use Workshop1`
    * Currently selected database: <br>
         `db`
    * Drop database: <br>
@@ -40,33 +41,43 @@ d. **MongoDB Queries**: <br>
          `show dbs`
 * Collections
    * Create collection: <br>
-		`db.createCollection(COLLECTION_NAME)` 
+		`db.createCollection(COLLECTION_NAME)`<br>
+        Ex:`db.createCollection("Students")` 
    * Drop collection: <br>
-        `db.COLLECTION_NAME.drop()` 
+        `db.COLLECTION_NAME.drop()`<br>
+        Ex:`db.Students.drop()`
    * Show collections: <br>
          `show collections`
 * Documents
    * Insert document: <br>
-		`db.COLLECTION_NAME.insert(document)` 
-
+		`db.COLLECTION_NAME.insert(document)` <br>
+         Ex (Single Insert):`db.Students.insert({"Name":"John Wu","Email":"jhon@cmu.edu"})`<br>
+         Ex (Multi Insert):`db.Students.insert([{"Name":"Alex","Email":"alex@cmu.edu"},{"Name":"Sam","Email":"sam@cmu.edu","Address":"90 Evandale Ave"}])`
    * Query documents: <br>
       * Display all the documents in a non-structured way: <br>
          `db.COLLECTION_NAME.find()` <br>
+          Ex:`db.Students.find()`
       * Display all the documents in a structured way: <br>
          `db.COLLECTION_NAME.find().pretty()` <br>
+          Ex:`db.Students.find().pretty()`
       * AND & OR queries: <br>
-         `db.mycol.find({$and: [{key1: value1}, {key2:value2}]}).pretty()` <br>
+         `db.COLLECTION_NAME.find({$and: [{key1: value1}, {key2:value2}]}).pretty()` <br>
+          Ex:`db.Students.find({$and: [{"Name": "Sam"}, {"Email":"sam@cmu.edu"}]}).pretty()`
       * 'Likes' queries: <br>
-         `db.mycol.find({"likes":{$lt:50}}).pretty()` <br>
+         `db.COLLECTION_NAME.find({"FIELD":{$lt:VALUE}}).pretty()` <br>
+          Ex:`db.Students.find({"Age":{$lte:23}}).pretty()`          
 
    * Update documents: <br>
 		* The update() method updates the values in the existing document:<br>
-           `db.COLLECTION_NAME.update(SELECTION_CRITERIA, UPDATED_DATA)`
+           `db.COLLECTION_NAME.update(SELECTION_CRITERIA, UPDATED_DATA)`<br>
+            Ex:`db.Students.update("Name":"Sam",{$set:{"Age":23}})`
         * The save() method replaces the existing document with the new document passed in the save() method:<br>
-           `db.COLLECTION_NAME.save({_id:ObjectId(),NEW_DATA})`
+           `db.COLLECTION_NAME.save({_id:ObjectId(),NEW_DATA})`<br>
+            Ex:`db.Students.save({"_id" : ObjectId("5d646e92a0bb48c5ff9daf6f"),"Name" : "Alex","Age" : "24"})` 
 
    * Delete documents: <br>
-         `db.COLLECTION_NAME.remove(DELLETION_CRITTERIA)`
+         `db.COLLECTION_NAME.remove(DELLETION_CRITTERIA)`<br>
+          Ex:`db.Students.remove({"Name":"John Wu"})`
 
 ### 3. Using MongoDB Compass
 * Tutorial: https://docs.mongodb.com/manual/tutorial/getting-started/
