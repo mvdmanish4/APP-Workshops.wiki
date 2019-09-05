@@ -10,3 +10,6 @@
 * Run `brew services start mongodb-community` to start mongodb and also set it up to run at startup
 * Run `brew services stop mongodb-community` to stop mongodb and remove it from starting at startup
 
+`
+brew tap mongodb/brew
+`
