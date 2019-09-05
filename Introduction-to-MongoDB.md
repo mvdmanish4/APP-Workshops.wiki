@@ -8,17 +8,6 @@
 * MongoDB: https://www.mongodb.com/download-center/community
 * MongoDB Compass: https://www.mongodb.com/download-center/compass
 
-#### Installing on a Mac
-
-* Remove all previous references to mongodb
-* Make sure you have homebrew installed
-* Run `brew tap mongodb/brew`
-* Run `brew info mongodb` to make sure mongodb is available on tap
-* Run `brew install mongodb-community` to install mongdb
-* Run `brew services start mongodb-community` to start mongodb and also set it up to run at startup
-* Run `brew services stop mongodb-community` to stop mongodb and remove it from starting at startup
-
-
 ### 2. Overview of MongoDB basics
 a. **SQL vs NoSQL**: <br>
 * SQL databases are primarily Relational Databases (RDBMS); whereas NoSQL database is primarily non-relational or distributed database.
