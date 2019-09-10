@@ -1,4 +1,5 @@
 ## Check if Mongo is already is installed
+Ref: https://canvas.cmu.edu/courses/10815/pages/installing-mongodb
 
 If you get the following, mongo is either not installed at all, or maybe installed in a folder without global access. 
 
