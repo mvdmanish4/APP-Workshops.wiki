@@ -2,9 +2,9 @@
 
 If you get the following message, Homebrew is not installed.<br>
 
-**$ mongo <br>**
-**- bash: mongo: command not found <br>**
-**$ <br>**
+**$ brew <br>**
+**-bash: brew: command not found <br>**
+**$<br>**
 
 If you get the following message, Homebrew is installed. 
 
