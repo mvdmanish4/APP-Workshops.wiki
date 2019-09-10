@@ -1,4 +1,5 @@
 ## Check if you already have Homebrew
+Ref: https://canvas.cmu.edu/courses/10815/pages/installing-homebrew
 
 If you get the following message, Homebrew is not installed.<br>
 
