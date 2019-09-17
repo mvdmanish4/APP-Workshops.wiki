@@ -16,3 +16,6 @@ ii) https://www.w3schools.com/js/js_htmldom_navigation.asp
 ![Node Relationships ](https://i.ibb.co/WkMPRFD/Screen-Shot-2019-09-16-at-6-49-37-PM.png)
 
 ![Details](https://i.ibb.co/tpGJb3M/Screen-Shot-2019-09-16-at-6-51-52-PM.png)
+
+## 4. Publish Web App with Github
+Reference: https://hackernoon.com/use-custom-domain-with-github-pages-2-straightforward-steps-cf561eee244f
