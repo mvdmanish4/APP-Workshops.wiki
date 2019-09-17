@@ -10,5 +10,8 @@ a. **Workshop 1 - 26th Aug, 2019**
 b. **Workshop 2 - 4th Sept, 2019**
 * Introduction to MongoDB  
 
-b. **Workshop 3 - 9th Sept, 2019**
+c. **Workshop 3 - 9th Sept, 2019**
 * Java-MongoDB connection  
+
+d. **Workshop 4 - 16th Sept, 2019**
+* Introduction to HTML, CSS and JavaScript  
