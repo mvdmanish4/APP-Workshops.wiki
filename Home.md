@@ -15,3 +15,6 @@ c. **Workshop 3 - 9th Sept, 2019**
 
 d. **Workshop 4 - 16th Sept, 2019**
 * Introduction to HTML, CSS and JavaScript  
+
+e. **Workshop 5 - 23rd Sept, 2019**
+* Introduction to APIs   
