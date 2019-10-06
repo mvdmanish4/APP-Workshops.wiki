@@ -1,6 +1,6 @@
 ## Introduction to the root project
 
-Ensure the project setup as mentioned here has been completed: <br/> https://github.com/mvdmanish4/APP-Workshops/wiki/Workshop-6:-Installation-&-Project-Setup
+Ensure the project is set up as mentioned here: <br/> https://github.com/mvdmanish4/APP-Workshops/wiki/Workshop-6:-Installation-&-Project-Setup
 
 ### Understanding the structure of the root project
 
@@ -19,8 +19,8 @@ This package contains key properties required to create HTTP requests and respon
 		* **ErrorModel**: This class defines the structure of the HTTP exception being caused.
    		* **HttpBadRequestException**: The 400 Bad Request Exception is an HTTP response status code that indicates that the 
           server was unable to process the request sent by the client due to invalid syntax. 
-   		* **HttpInternalServerException**: The 5OO Internal Server Exception returned by the server when the server encounters an unexpected condition that prevented it from fulfilling the request from a client. It is the general catch-all error when the server throws an exception. It is the error message when no more specific error message is suitable.
-   		* **HttpNotFoundException**: The 404 Not Found Exception to indicate that the browser was able to communicate with a given server, but the server could not find what was requested.  
+   		* **HttpInternalServerException**: The 5OO Internal Server Exception is returned by the server when the server encounters an unexpected condition that prevented it from fulfilling the request from a client. It is the general catch-all error when the server throws an exception. It is the error message when no more specific error message is suitable.
+   		* **HttpNotFoundException**: The 404 Not Found Exception is to indicate that the browser was able to communicate with a given server, but the server could not find what was requested.  
    		* **HttpUnauthorizedException**: The 401 Unauthorized Exception is an HTTP response status code indicating that the request sent by the client could not be authenticated.
    * **interfaces** 
    		* **HttpInterface**: Base class that defines the type of exceptions that can be caused as a result of the HTTP Interfaces defined.
@@ -29,7 +29,7 @@ This package contains key properties required to create HTTP requests and respon
    * **responses**
         * **AppResponse**: This class defines the structure of the response being returned.  
    * **utils**
-		* **CORSFilter**: CORS (Cross Origin Resource Sharing) is a mechanism supported by W3C to enable cross-origin requests in web-browsers. CORS requires support from both browser and server to work. <Refer to the comments in the code to understand the request/response properties set to the project>. 
+		* **CORSFilter**: CORS (Cross Origin Resource Sharing) is a mechanism supported by W3C to enable cross-origin requests in web-browsers. CORS requires support from both browser and server to work. <Refer to the comments in the code to understand the request/response properties set for this project>. 
    		* **Patch**:
    * **AppApplication**:
      This class is being referenced in the "web.xml" file and is the basis for the execution of the project.
@@ -37,20 +37,20 @@ This package contains key properties required to create HTTP requests and respon
 **3. managers** <br/>
 This package contains all the actions associated with a resource. (Ex: Create, Update or Delete a resource).
 
-   * Manager: 
-   * UserManager: 
+   * **Manager**: Base class that defines the application-level exceptions that can be caused.
+   * **UserManager**: Associated with the UserHttpInterface, this class has methods that interact with MongoDB and perform actions depending on the type of request. 
 
 **4. models** <br/>
 This package contains a list of all resources and their respective member attributes. 
 
-   * User:  
+   * **User**: The structure and attributes/properties supported by a resource are defined here. The attributes/properties should at the least have all the fields defined as a part of the collection in the database. 
 
 **5. utils** <br/>
 This package has a list of all actions and constants required across the whole project.
 
-   * AppLogger:
-   * Config:
-   * MongoPool:
+   * **AppLogger**: This class supports the logging required for the project.
+   * **Config**: List of all constants used across the project.
+   * **MongoPool**: This class is responsible for creating a connection with MongoDB.
 
 ## Executing root project - API Calls
 
