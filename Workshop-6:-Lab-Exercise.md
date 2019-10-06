@@ -19,7 +19,8 @@
        * Vehicle No:65IU89
        * Bank Acc No: 987654321
 4. Create a GET request to get a list of all the driver details.
-5. Create a PATCH request to update the details of the following driver. 
+5. Create a GET request to get details of Driver 1.
+6. Create a PATCH request to update the details of the following driver. 
    * Driver 1
        * Phone No: 4089763456
    
