@@ -18,3 +18,6 @@ d. **Workshop 4 - 16th Sept, 2019**
 
 e. **Workshop 5 - 23rd Sept, 2019**
 * Introduction to APIs   
+
+e. **Workshop 6 - 07th Oct, 2019**
+* REST APIs development    
