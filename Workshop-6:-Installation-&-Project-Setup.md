@@ -2,7 +2,7 @@
 Download: https://www.getpostman.com/downloads/
 
 ## Project Setup
-Source Code: https://github.com/cmu-mirakle2000/app-base-2019
+Source Code: https://github.com/mvdmanish4/app-base-2019.git
 
 **Step 1:** <br/>
 Create a new project using version control. 
