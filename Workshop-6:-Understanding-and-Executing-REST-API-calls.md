@@ -30,7 +30,7 @@ This package contains key properties required to create HTTP requests and respon
         * **AppResponse**: This class defines the structure of the response being returned.  
    * **utils**
 		* **CORSFilter**: CORS (Cross Origin Resource Sharing) is a mechanism supported by W3C to enable cross-origin requests in web-browsers. CORS requires support from both browser and server to work. <Refer to the comments in the code to understand the request/response properties set for this project>. 
-   		* **Patch**:
+   		* **Patch**: Jersey does not support the header "PATCH". This interface defines the access method "PATCH".
    * **AppApplication**:
      This class is being referenced in the "web.xml" file and is the basis for the execution of the project.
 
