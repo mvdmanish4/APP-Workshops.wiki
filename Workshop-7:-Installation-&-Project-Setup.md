@@ -52,5 +52,5 @@ Click on the "+" sign and enter the "http://localhost:8080/api/". Hit Send
 
 ## Next Steps...
 Refer to the following URL to understand and execute the project you've setup: <br/>
-https://github.com/mvdmanish4/APP-Workshops/wiki/Workshop-6:-Understanding-and-Executing-REST-API-calls
+https://github.com/mvdmanish4/APP-Workshops/wiki/Workshop-7:-Understanding-and-Executing-REST-API-calls
 
