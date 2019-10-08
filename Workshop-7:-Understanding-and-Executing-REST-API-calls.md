@@ -173,5 +173,7 @@ Body: N/A <br/>
 }
 ```
 ## Next Steps...
-Complete the assignment here: https://github.com/mvdmanish4/APP-Workshops/wiki/Workshop-6:-Lab-Exercise 
+Complete the assignment here: <br/>
+https://github.com/mvdmanish4/APP-Workshops/wiki/Workshop-7:-Lab-Exercise
+
 
