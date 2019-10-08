@@ -30,9 +30,25 @@ Ensure your "Deployment" configurations are set as below
 ![](https://i.ibb.co/vmHmNqW/5.png)
 
 **Step 6:** <br/>
-Now execute the project and the result should be as shown below.
+Now execute the project
 
-![](https://i.ibb.co/sw6tVtQ/6.png)
+**Step 7:** <br/>
+Launch Postman and close the popup
+
+![](https://cdn1.imggmi.com/uploads/2019/10/8/05bed312c961608e72e55b6a96cb6bed-full.png)
+
+**Step 8:** <br/>
+Click on the "+" sign and enter the "http://localhost:8080/api/". Hit Send
+
+![](https://cdn1.imggmi.com/uploads/2019/10/8/868e65e75066c6ad1c8d2f22b3ff53e8-full.png)
+
+**Step 9:** <br/>
+ Result should be as shown below.
+
+![](https://cdn1.imggmi.com/uploads/2019/10/8/4605b10520a474d8b402d3a27231b70c-full.png)
+
+
+
 
 ## Next Steps...
 Refer to the following URL to understand and execute the project you've setup: <br/>
