@@ -52,6 +52,19 @@ This package has a list of all actions and constants required across the whole p
    * **Config**: List of all constants used across the project.
    * **MongoPool**: This class is responsible for creating a connection with MongoDB.
 
+## Querying using Postman
+
+Ex: POST request
+* Use the dropdown to the left of "Enter request URL". Change the method type to "POST". 
+* Right beneath the "Enter request URL" input box, choose the tab "Body".
+* Choose "raw" and change the type to "JSON".
+* Provide the body as shown below.
+
+![](https://cdn1.imggmi.com/uploads/2019/10/8/5989968c0ad2c2693fa68e4b2599ac1c-full.png)
+
+* Hit Send and review the response to check the status of the request. 
+
+
 ## Executing root project - API Calls
 
 Run your project and use Postman to execute the API calls.
