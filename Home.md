@@ -19,5 +19,8 @@ d. **Workshop 4 - 16th Sept, 2019**
 e. **Workshop 5 - 23rd Sept, 2019**
 * Introduction to APIs   
 
-e. **Workshop 6 - 07th Oct, 2019**
+f. **Workshop 7 - 07th Oct, 2019**
 * REST APIs development    
+
+g. **Workshop 8 - 14th Oct, 2019**
+* Branching in Git
