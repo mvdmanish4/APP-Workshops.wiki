@@ -22,5 +22,6 @@ e. **Workshop 5 - 23rd Sept, 2019**
 f. **Workshop 7 - 07th Oct, 2019**
 * REST APIs development    
 
-g. **Workshop 8 - 14th Oct, 2019**
+g. **Workshop 9 - 21st Oct, 2019**
 * Branching in Git
+* Sorting and Pagination with REST APIs
