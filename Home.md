@@ -28,3 +28,8 @@ g. **Workshop 9 - 21st Oct, 2019**
 
 h. **Workshop 10 - 28th Oct, 2019**
 * Introduction to Sessions
+
+i. **Workshop 11 - 4th Nov, 2019**
+* Introduction to Angular
+
+
